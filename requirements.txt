@@ -1,0 +1,12 @@
+pandas
+numpy
+scikit-learn
+scipy
+joblib
+matplotlib
+fastapi
+uvicorn
+pydantic
+httpx
+pytest
+jupyter
